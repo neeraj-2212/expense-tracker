@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "585409187518",
+    "project_id": "budget-f3d45",
+    "storage_bucket": "budget-f3d45.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:585409187518:android:97b52753f2b04e112a98ef",
+        "android_client_info": {
+          "package_name": "com.example.trackeasier"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAxh9oGn2ET2v8Qq-Lgp9brB8SPGrF-mg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
